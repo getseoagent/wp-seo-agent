@@ -1,0 +1,41 @@
+# Node
+node_modules/
+.env
+.env.local
+
+# Built React (regenerated)
+plugin/assets/dist/
+
+# PHP
+vendor/
+composer.lock
+.phpunit.result.cache
+
+# TypeScript incremental
+*.tsbuildinfo
+
+# Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs
+*.log
+
+# wp.org build output
+dist/
+
+# wp.org banner sources (pre-resize working files)
+wporg-assets/banner-raw-*
+wporg-assets/banner-nano-v1.*
+
+# Local sandbox WP testbed (Plugin Check / smoke)
+.testbed-tmp/
+
+# Backups (e.g. .env.bak from sed -i.bak)
+*.bak
+
+# Belt-and-suspenders for env files
+.env*
+!.env.example
